@@ -40,7 +40,7 @@ jobs:
       - name: Package public site only
         run: |
           mkdir -p site/data
-          cp index.html app.js styles.css site/
+          cp index.html app.js styles.css tokens.css base.css site/
           cp data/matches.json data/history.json site/data/
       - uses: actions/upload-pages-artifact@v4
         with:

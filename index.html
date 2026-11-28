@@ -1,1 +1,135 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#b5122a"><title>Atleti TV · Calendario</title><link rel="stylesheet" href="styles.css"></head><body><main class="container"><header><div class="crest">A</div><div><h1>Atleti TV</h1><p>Calendario y dónde verlo · Primer equipo masculino</p></div></header><section class="hero"><h2>¿Dónde veo al Atleti?</h2><p><strong>TV:</strong> DAZN y Movistar Plus+ Plan Libre. <strong>iPad:</strong> Movistar LaLiga y Liga de Campeones.</p><p id="warning" role="status" hidden></p><small id="updated">Cargando calendario…</small></section><nav aria-label="Filtrar partidos"><button data-filter="all" class="active" aria-pressed="true">Todos</button><button data-filter="tv">📺 TV</button><button data-filter="ipad">📱 iPad</button><button data-filter="pending">Pendientes</button></nav><section id="matches" aria-live="polite"></section><section class="history"><h2>Últimos cambios</h2><div id="changes">Sin cambios registrados todavía.</div></section><footer>Fechas oficiales; operadores publicados para cada encuentro en la guía TV. Plan Libre requiere además coincidencia en Movistar. Sin asignación por derechos generales. Datos informativos, sujetos a cambios. <a href="https://www.futbolenlatv.es/equipo/at-madrid">Guía TV</a> · <a href="https://www.movistarplus.es/deportes/futbol/horarios">M+ Plan Libre</a> · <a href="https://www.laliga.com/clubes/atletico-de-madrid/proximos-partidos">LaLiga</a> · <a href="https://www.atleticodemadrid.com/calendario-completo-primer-equipo/">Calendario oficial</a></footer></main><script src="app.js" defer></script></body></html>
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#a90817">
+  <meta name="description" content="Calendario del primer equipo masculino del Atlético de Madrid con horarios oficiales y operadores verificados para TV e iPad.">
+  <title>Atleti TV: Calendario y dónde verlo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@700&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al calendario</a>
+
+  <header class="club-bar">
+    <div class="club-bar__inner container">
+      <div class="brand">
+        <div class="crest" aria-hidden="true">
+          <span class="crest__stripe"></span>
+          <span class="crest__stripe"></span>
+          <span class="crest__stripe"></span>
+        </div>
+        <div class="brand__text">
+          <h1>Atleti TV</h1>
+          <p class="brand__sub">Calendario y dónde verlo, primer equipo masculino</p>
+        </div>
+      </div>
+      <div class="status-meta">
+        <small id="updated">Cargando calendario…</small>
+      </div>
+    </div>
+  </header>
+
+  <div class="alert-strip container">
+    <p id="warning" role="status" hidden></p>
+  </div>
+
+  <main id="main" class="workspace container">
+    <div class="deck">
+      <section id="next-match" class="next-match" aria-labelledby="next-match-heading" aria-live="polite">
+        <div class="next-match__body">
+          <h2 id="next-match-heading" class="next-match__title">Próximo partido</h2>
+          <p class="next-match__placeholder">Consultando el calendario oficial del club…</p>
+        </div>
+      </section>
+
+      <section class="hero" aria-labelledby="guide-heading">
+        <h2 id="guide-heading">¿Dónde veo al Atleti?</h2>
+        <dl class="setup-list">
+          <div class="setup-item">
+            <dt>
+              <svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="15" rx="2"/><polyline points="17 2 12 7 7 2"/></svg>
+              <span>TV</span>
+            </dt>
+            <dd>DAZN y Movistar Plus+ Plan Libre.</dd>
+          </div>
+          <div class="setup-item">
+            <dt>
+              <svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+              <span>iPad</span>
+            </dt>
+            <dd>Movistar LaLiga y Liga de Campeones.</dd>
+          </div>
+        </dl>
+      </section>
+    </div>
+
+    <nav class="filter-bar" aria-label="Filtrar partidos">
+      <button type="button" data-filter="all" class="active" aria-pressed="true">
+        <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        <span>Todos</span>
+        <span class="filter-count num" data-count="all"></span>
+      </button>
+      <button type="button" data-filter="tv" aria-pressed="false">
+        <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="15" rx="2"/><polyline points="17 2 12 7 7 2"/></svg>
+        <span>TV</span>
+        <span class="filter-count num" data-count="tv"></span>
+      </button>
+      <button type="button" data-filter="ipad" aria-pressed="false">
+        <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+        <span>iPad</span>
+        <span class="filter-count num" data-count="ipad"></span>
+      </button>
+      <button type="button" data-filter="pending" aria-pressed="false">
+        <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <span>Pendientes</span>
+        <span class="filter-count num" data-count="pending"></span>
+      </button>
+    </nav>
+
+    <div class="board">
+      <section class="schedule" aria-labelledby="schedule-heading">
+        <div class="section-head">
+          <h2 id="schedule-heading">Próximos partidos</h2>
+          <p id="filter-status" class="section-meta" aria-live="polite"></p>
+        </div>
+        <div id="matches" aria-live="polite">
+          <p class="state-msg">Cargando próximos partidos…</p>
+        </div>
+      </section>
+
+      <aside class="history" aria-labelledby="history-heading">
+        <div class="section-head">
+          <h2 id="history-heading">Últimos cambios</h2>
+        </div>
+        <div id="changes">Sin cambios registrados todavía.</div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="club-footer">
+    <div class="footer-top container">
+      <div class="footer-brand">
+        <p class="footer-wordmark">Atleti TV</p>
+        <p class="footer-note">Calendario y operadores verificados del primer equipo masculino.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="https://www.futbolenlatv.es/equipo/at-madrid" target="_blank" rel="noopener noreferrer">Guía TV</a></li>
+        <li><a href="https://www.movistarplus.es/deportes/futbol/horarios" target="_blank" rel="noopener noreferrer">M+ Plan Libre</a></li>
+        <li><a href="https://www.laliga.com/clubes/atletico-de-madrid/proximos-partidos" target="_blank" rel="noopener noreferrer">LaLiga</a></li>
+        <li><a href="https://www.atleticodemadrid.com/calendario-completo-primer-equipo/" target="_blank" rel="noopener noreferrer">Calendario oficial</a></li>
+      </ul>
+    </div>
+    <div class="footer-legal">
+      <div class="container">
+        <p>Fechas oficiales; operadores publicados para cada encuentro en la guía TV. Plan Libre requiere además coincidencia en Movistar. Sin asignación por derechos generales. Datos informativos, sujetos a cambios.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

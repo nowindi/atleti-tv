@@ -1,0 +1,103 @@
+:root {
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --space-4xl: 144px;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.2rem;
+  --text-xl: 1.44rem;
+  --text-2xl: 1.728rem;
+  --text-3xl: 2.074rem;
+
+  --text-display-s: 1.728rem;
+  --text-display: 2.074rem;
+  --text-section: 1.44rem;
+  --text-title: 1.2rem;
+  --text-lead: 1rem;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+
+  --container: 1360px;
+  --gutter: 40px;
+  --gap-columns: 24px;
+  --section-gap-s: 40px;
+  --section-gap: 64px;
+  --section-gap-l: 96px;
+
+  --z-base: 1;
+  --z-raised: 10;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-sticky-nav: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+  --z-tooltip: 600;
+
+  /* Brand spec: atleticodemadrid.com (fetched 2026-11-28)
+   * --blue-atm #282A6F, --red-atm #E8151E, --red-hard-atm #C12A21,
+   * warm stone #E4DCD7 / #EDECE2, ink #111211 — mapped to OKLCH */
+  --color-paper: oklch(97.2% 0.007 78);
+  --color-paper-2: oklch(94.2% 0.011 82);
+  --color-paper-3: oklch(90% 0.013 62);
+  --color-surface: oklch(99% 0.005 78);
+
+  --color-ink: oklch(18% 0.018 270);
+  --color-ink-2: oklch(34% 0.038 270);
+  --color-muted: oklch(46% 0.035 270);
+  --color-rule: oklch(86.5% 0.014 60);
+  --color-rule-strong: oklch(76% 0.018 60);
+
+  --color-navy: oklch(31.5% 0.118 272);
+  --color-navy-deep: oklch(26.5% 0.105 272);
+  --color-navy-ink: oklch(97.5% 0.006 78);
+  --color-navy-muted: oklch(84% 0.025 272);
+  --color-navy-rule: oklch(44% 0.075 272);
+  --color-navy-well: oklch(24% 0.095 272);
+
+  --color-accent: oklch(53.5% 0.215 26);
+  --color-accent-deep: oklch(46.5% 0.185 26);
+  --color-accent-ink: oklch(98% 0.005 78);
+  --color-accent-rule: oklch(62% 0.165 26);
+  --color-focus: oklch(50% 0.20 26);
+
+  --color-error: oklch(46.5% 0.185 26);
+  --color-success: oklch(38% 0.105 155);
+
+  --color-tv-bg: oklch(93.5% 0.038 155);
+  --color-tv-ink: oklch(33.5% 0.095 155);
+  --color-tv-rule: oklch(81% 0.06 155);
+
+  --color-ipad-bg: oklch(93% 0.026 272);
+  --color-ipad-ink: oklch(31.5% 0.118 272);
+  --color-ipad-rule: oklch(80% 0.048 272);
+
+  --color-pending-bg: oklch(94.5% 0.048 82);
+  --color-pending-ink: oklch(37.5% 0.095 68);
+  --color-pending-rule: oklch(82% 0.072 78);
+
+  --font-display: "Antonio", "Arial Narrow", ui-sans-serif, sans-serif;
+  --font-body: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-outlier: var(--font-display);
+  --display-weight: 700;
+
+  --radius-chip: 2px;
+  --radius-card: 4px;
+  --radius-pill: 4px;
+  --rule-hair: 1px;
+  --shadow-card: 0 1px 2px oklch(22% 0.04 272 / 0.06);
+  --tracking-display: -0.015em;
+}
