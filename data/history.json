@@ -3415,5 +3415,54 @@
         ]
       }
     }
+  },
+  {
+    "at": "2026-11-29T17:13:24+01:00",
+    "matchId": "2026-11-29-elche",
+    "kind": "updated",
+    "before": {
+      "home": "Elche",
+      "away": "Atlético de Madrid",
+      "competition": "LaLiga",
+      "season": 2026,
+      "round": "14",
+      "date": "2026-11-28",
+      "dateCandidates": [
+        "2026-11-28"
+      ],
+      "dateLabel": "Sábado 28 de noviembre",
+      "time": "18:30",
+      "scheduleStatus": "confirmed",
+      "channels": [
+        "M_LALIGA"
+      ],
+      "channelStatus": "listed",
+      "verificationStatus": "verified"
+    },
+    "after": {
+      "home": "Elche",
+      "away": "Atlético de Madrid",
+      "competition": "LaLiga",
+      "season": 2026,
+      "round": "14",
+      "date": "2026-11-28",
+      "dateCandidates": [
+        "2026-11-28"
+      ],
+      "dateLabel": "Sábado 28 de noviembre",
+      "time": "18:30",
+      "scheduleStatus": "confirmed",
+      "channels": [],
+      "channelStatus": "pending",
+      "verificationStatus": "verified"
+    },
+    "evidence": {
+      "schedule": {
+        "url": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo/",
+        "text": "LaLiga · Jornada 14 · Elche – Atlético de Madrid · Sábado 28 de noviembre · 18:30",
+        "checkedAt": "2026-11-29T17:13:24+01:00"
+      },
+      "channels": {}
+    }
   }
 ]
