@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T21:11:51+01:00",
+  "updatedAt": "2026-12-02T11:14:50+01:00",
   "matches": [
     {
       "id": "63f703f3711de9f169ae",
@@ -684,9 +684,19 @@
       "time": "21:00",
       "scheduleStatus": "confirmed",
       "scheduleSource": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo/",
-      "channels": [],
-      "channelEvidence": {},
-      "channelStatus": "pending",
+      "channels": [
+        "M_CHAMPIONS"
+      ],
+      "channelEvidence": {
+        "M_CHAMPIONS": [
+          {
+            "url": "https://www.partidostv.com/partido/psv-eindhoven-atletico-de-madrid-9105",
+            "text": "PSV Eindhoven – Atlético de Madrid · 09/12/2026 21:00 · M+ Liga de Campeones",
+            "checkedAt": "2026-11-21T10:23:01+01:00"
+          }
+        ]
+      },
+      "channelStatus": "listed",
       "verificationStatus": "verified",
       "channelCheckedAt": "2026-12-02T05:23:20+01:00",
       "scheduleEvidence": {
@@ -749,7 +759,8 @@
       "scheduleStatus": "confirmed",
       "scheduleSource": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo/",
       "channels": [
-        "M_LALIGA"
+        "M_LALIGA",
+        "M_PLUS"
       ],
       "channelEvidence": {
         "M_LALIGA": [
@@ -757,6 +768,13 @@
             "url": "https://www.futbolenlatv.es/equipo/at-madrid",
             "text": "2026-12-20 16:15 · Celta – Atlético de Madrid · M+ LALIGA (M54 O110), Movistar Plus+ (M8): VER PARTIDO, Orange Fútbol 1 (107), M+ LALIGA HDR (M440 O111), LaLiga TV Bar",
             "checkedAt": "2026-12-02T05:23:20+01:00"
+          }
+        ],
+        "M_PLUS": [
+          {
+            "url": "https://www.movistarplus.es/deportes/futbol/horarios",
+            "text": "Plan Libre: Jornada 17 RC Celta - Atlético de Madrid, 20 dic, emisión 16:08h",
+            "checkedAt": "2026-12-02T11:14:50+01:00"
           }
         ]
       },
