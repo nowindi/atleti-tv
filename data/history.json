@@ -3806,5 +3806,93 @@
         ]
       }
     }
+  },
+  {
+    "at": "2026-12-05T00:53:38+01:00",
+    "matchId": "2026-12-09-psv",
+    "kind": "updated",
+    "before": {
+      "home": "PSV",
+      "away": "Atlético de Madrid",
+      "competition": "Champions League",
+      "season": 2026,
+      "round": "6",
+      "date": "2026-12-09",
+      "dateCandidates": [
+        "2026-12-09"
+      ],
+      "dateLabel": "Miércoles 9 de diciembre",
+      "time": "21:00",
+      "scheduleStatus": "confirmed",
+      "channels": [],
+      "channelStatus": "pending",
+      "verificationStatus": "verified"
+    },
+    "after": {
+      "home": "PSV",
+      "away": "Atlético de Madrid",
+      "competition": "Champions League",
+      "season": 2026,
+      "round": "6",
+      "date": "2026-12-09",
+      "dateCandidates": [
+        "2026-12-09"
+      ],
+      "dateLabel": "Miércoles 9 de diciembre",
+      "time": "21:00",
+      "scheduleStatus": "confirmed",
+      "channels": [
+        "M_CHAMPIONS"
+      ],
+      "channelStatus": "listed",
+      "verificationStatus": "verified"
+    },
+    "evidence": {
+      "schedule": {
+        "url": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo/",
+        "text": "Champions League · Jornada 6 · PSV – Atlético de Madrid · Miércoles 9 de diciembre · 21:00",
+        "checkedAt": "2026-12-05T00:53:38+01:00"
+      },
+      "channels": {
+        "M_CHAMPIONS": [
+          {
+            "url": "https://www.futbolenlatv.es/equipo/at-madrid",
+            "text": "2026-12-09 21:00 · PSV – Atlético de Madrid · M+ Liga de Campeones 2 (M61 O117), M+ Liga de Campeones 4 (M180 O119)",
+            "checkedAt": "2026-12-05T00:53:38+01:00"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "at": "2026-12-05T00:53:38+01:00",
+    "matchId": "c3641f21cbd235007385",
+    "kind": "added",
+    "before": null,
+    "after": {
+      "home": "Arosa",
+      "away": "Atlético de Madrid",
+      "competition": "Copa del Rey",
+      "season": 2026,
+      "round": "dieciseisavos de final",
+      "date": "2026-12-16",
+      "dateCandidates": [
+        "2026-12-16"
+      ],
+      "dateLabel": "Miércoles 16 de diciembre",
+      "time": "21:00",
+      "scheduleStatus": "confirmed",
+      "channels": [],
+      "channelStatus": "pending",
+      "verificationStatus": "verified"
+    },
+    "evidence": {
+      "schedule": {
+        "url": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo/",
+        "text": "Copa del Rey · Jornada dieciseisavos de final · Arosa – Atlético de Madrid · Miércoles 16 de diciembre · 21:00",
+        "checkedAt": "2026-12-05T00:53:38+01:00"
+      },
+      "channels": {}
+    }
   }
 ]
