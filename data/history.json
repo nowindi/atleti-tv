@@ -3894,5 +3894,63 @@
       },
       "channels": {}
     }
+  },
+  {
+    "at": "2026-12-05T17:20:07+01:00",
+    "matchId": "d553196e880287f99ded",
+    "kind": "updated",
+    "before": {
+      "home": "Rayo Vallecano",
+      "away": "Atlético de Madrid",
+      "competition": "LaLiga",
+      "season": 2026,
+      "round": "18",
+      "date": null,
+      "dateCandidates": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "dateLabel": "Sábado 2 o domingo 3 de enero",
+      "time": null,
+      "scheduleStatus": "pending",
+      "channels": [],
+      "channelStatus": "pending",
+      "verificationStatus": "verified"
+    },
+    "after": {
+      "home": "Rayo Vallecano",
+      "away": "Atlético de Madrid",
+      "competition": "LaLiga",
+      "season": 2026,
+      "round": "18",
+      "date": "2027-01-02",
+      "dateCandidates": [
+        "2027-01-02"
+      ],
+      "dateLabel": "Sábado 2 de enero",
+      "time": "14:00",
+      "scheduleStatus": "confirmed",
+      "channels": [
+        "DAZN"
+      ],
+      "channelStatus": "listed",
+      "verificationStatus": "verified"
+    },
+    "evidence": {
+      "schedule": {
+        "url": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo/",
+        "text": "LaLiga · Jornada 18 · Rayo Vallecano – Atlético de Madrid · Sábado 2 de enero · 14:00",
+        "checkedAt": "2026-12-05T17:20:07+01:00"
+      },
+      "channels": {
+        "DAZN": [
+          {
+            "url": "https://www.futbolenlatv.es/equipo/at-madrid",
+            "text": "2027-01-02 14:00 · Rayo Vallecano – Atlético de Madrid · DAZN LaLiga (M55 O113), DAZN (Ver en directo), LaLiga TV Bar",
+            "checkedAt": "2026-12-05T17:20:07+01:00"
+          }
+        ]
+      }
+    }
   }
 ]
