@@ -3952,5 +3952,54 @@
         ]
       }
     }
+  },
+  {
+    "at": "2026-12-07T00:19:19+01:00",
+    "matchId": "2026-12-06-betis",
+    "kind": "updated",
+    "before": {
+      "home": "Atlético de Madrid",
+      "away": "Betis",
+      "competition": "LaLiga",
+      "season": 2026,
+      "round": "15",
+      "date": "2026-12-06",
+      "dateCandidates": [
+        "2026-12-06"
+      ],
+      "dateLabel": "Domingo 6 de diciembre",
+      "time": "21:00",
+      "scheduleStatus": "confirmed",
+      "channels": [
+        "M_LALIGA"
+      ],
+      "channelStatus": "listed",
+      "verificationStatus": "verified"
+    },
+    "after": {
+      "home": "Atlético de Madrid",
+      "away": "Betis",
+      "competition": "LaLiga",
+      "season": 2026,
+      "round": "15",
+      "date": "2026-12-06",
+      "dateCandidates": [
+        "2026-12-06"
+      ],
+      "dateLabel": "Domingo 6 de diciembre",
+      "time": "21:00",
+      "scheduleStatus": "confirmed",
+      "channels": [],
+      "channelStatus": "pending",
+      "verificationStatus": "verified"
+    },
+    "evidence": {
+      "schedule": {
+        "url": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo/",
+        "text": "LaLiga · Jornada 15 · Atlético de Madrid – Betis · Domingo 6 de diciembre · 21:00",
+        "checkedAt": "2026-12-07T00:19:19+01:00"
+      },
+      "channels": {}
+    }
   }
 ]
