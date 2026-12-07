@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:19:19+01:00",
+  "updatedAt": "2026-12-07T11:14:11+01:00",
   "matches": [
     {
       "id": "63f703f3711de9f169ae",
@@ -766,7 +766,8 @@
       "scheduleStatus": "confirmed",
       "scheduleSource": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo/",
       "channels": [
-        "M_LALIGA"
+        "M_LALIGA",
+        "M_PLUS"
       ],
       "channelEvidence": {
         "M_LALIGA": [
@@ -775,11 +776,18 @@
             "text": "2026-12-20 16:15 · Celta – Atlético de Madrid · M+ LALIGA (M54 O110), Movistar Plus+ (M8): VER PARTIDO, Orange Fútbol 1 (107), M+ LALIGA HDR (M440 O111), LaLiga TV Bar",
             "checkedAt": "2026-12-07T00:19:19+01:00"
           }
+        ],
+        "M_PLUS": [
+          {
+            "url": "https://www.movistarplus.es/deportes/programacion",
+            "text": "Plan Libre: Jornada 17 RC Celta - Atlético de Madrid, 20 dic - 16:08h (inicio emisión; partido 16:15)",
+            "checkedAt": "2026-12-07T11:14:11+01:00"
+          }
         ]
       },
       "channelStatus": "listed",
       "verificationStatus": "verified",
-      "channelCheckedAt": "2026-12-07T00:19:19+01:00",
+      "channelCheckedAt": "2026-12-07T11:14:11+01:00",
       "scheduleEvidence": {
         "url": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo/",
         "text": "LaLiga · Jornada 17 · Celta – Atlético de Madrid · Domingo 20 de diciembre · 16:15",
