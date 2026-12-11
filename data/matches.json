@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T01:02:49+01:00",
+  "updatedAt": "2026-12-11T11:15:00+01:00",
   "matches": [
     {
       "id": "63f703f3711de9f169ae",
@@ -728,11 +728,26 @@
       "time": "21:00",
       "scheduleStatus": "confirmed",
       "scheduleSource": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo/",
-      "channels": [],
-      "channelEvidence": {},
-      "channelStatus": "pending",
+      "channels": [
+        "M_LALIGA"
+      ],
+      "channelEvidence": {
+        "M_LALIGA": [
+          {
+            "url": "https://www.mundoplus.tv/calendario/arosa-sc-atletico-de-madrid/",
+            "text": "16 diciembre 2026, 21:00 · Arosa SC – Atlético de Madrid · LaLiga por M+",
+            "checkedAt": "2026-12-11T11:15:00+01:00"
+          },
+          {
+            "url": "https://enquecanal.es/partido/arosa-atletico-copa-del-rey-2026-27/",
+            "text": "M+ LaLiga",
+            "checkedAt": "2026-12-11T11:15:00+01:00"
+          }
+        ]
+      },
+      "channelStatus": "listed",
       "verificationStatus": "verified",
-      "channelCheckedAt": "2026-12-11T01:02:49+01:00",
+      "channelCheckedAt": "2026-12-11T11:15:00+01:00",
       "scheduleEvidence": {
         "url": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo/",
         "text": "Copa del Rey · Jornada dieciseisavos de final · Arosa – Atlético de Madrid · Miércoles 16 de diciembre · 21:00",
