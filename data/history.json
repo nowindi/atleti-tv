@@ -4061,5 +4061,54 @@
         ]
       }
     }
+  },
+  {
+    "at": "2026-12-11T01:02:49+01:00",
+    "matchId": "2026-12-09-psv",
+    "kind": "updated",
+    "before": {
+      "home": "PSV",
+      "away": "Atlético de Madrid",
+      "competition": "Champions League",
+      "season": 2026,
+      "round": "6",
+      "date": "2026-12-09",
+      "dateCandidates": [
+        "2026-12-09"
+      ],
+      "dateLabel": "Miércoles 9 de diciembre",
+      "time": "21:00",
+      "scheduleStatus": "confirmed",
+      "channels": [
+        "M_CHAMPIONS"
+      ],
+      "channelStatus": "listed",
+      "verificationStatus": "verified"
+    },
+    "after": {
+      "home": "PSV",
+      "away": "Atlético de Madrid",
+      "competition": "Champions League",
+      "season": 2026,
+      "round": "6",
+      "date": "2026-12-09",
+      "dateCandidates": [
+        "2026-12-09"
+      ],
+      "dateLabel": "Miércoles 9 de diciembre",
+      "time": "21:00",
+      "scheduleStatus": "confirmed",
+      "channels": [],
+      "channelStatus": "pending",
+      "verificationStatus": "verified"
+    },
+    "evidence": {
+      "schedule": {
+        "url": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo/",
+        "text": "Champions League · Jornada 6 · PSV – Atlético de Madrid · Miércoles 9 de diciembre · 21:00",
+        "checkedAt": "2026-12-11T01:02:49+01:00"
+      },
+      "channels": {}
+    }
   }
 ]
