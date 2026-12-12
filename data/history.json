@@ -4110,5 +4110,114 @@
       },
       "channels": {}
     }
+  },
+  {
+    "at": "2026-12-12T01:26:49+01:00",
+    "matchId": "c3641f21cbd235007385",
+    "kind": "updated",
+    "before": {
+      "home": "Arosa",
+      "away": "Atlético de Madrid",
+      "competition": "Copa del Rey",
+      "season": 2026,
+      "round": "dieciseisavos de final",
+      "date": "2026-12-16",
+      "dateCandidates": [
+        "2026-12-16"
+      ],
+      "dateLabel": "Miércoles 16 de diciembre",
+      "time": "21:00",
+      "scheduleStatus": "confirmed",
+      "channels": [
+        "M_LALIGA"
+      ],
+      "channelStatus": "listed",
+      "verificationStatus": "verified"
+    },
+    "after": {
+      "home": "Arosa",
+      "away": "Atlético de Madrid",
+      "competition": "Copa del Rey",
+      "season": 2026,
+      "round": "dieciseisavos de final",
+      "date": "2026-12-16",
+      "dateCandidates": [
+        "2026-12-16"
+      ],
+      "dateLabel": "Miércoles 16 de diciembre",
+      "time": "21:00",
+      "scheduleStatus": "confirmed",
+      "channels": [],
+      "channelStatus": "pending",
+      "verificationStatus": "verified"
+    },
+    "evidence": {
+      "schedule": {
+        "url": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo/",
+        "text": "Copa del Rey · Jornada dieciseisavos de final · Arosa – Atlético de Madrid · Miércoles 16 de diciembre · 21:00",
+        "checkedAt": "2026-12-12T01:26:49+01:00"
+      },
+      "channels": {}
+    }
+  },
+  {
+    "at": "2026-12-12T01:26:49+01:00",
+    "matchId": "8086865d115ff8112ddd",
+    "kind": "updated",
+    "before": {
+      "home": "Celta",
+      "away": "Atlético de Madrid",
+      "competition": "LaLiga",
+      "season": 2026,
+      "round": "17",
+      "date": "2026-12-20",
+      "dateCandidates": [
+        "2026-12-20"
+      ],
+      "dateLabel": "Domingo 20 de diciembre",
+      "time": "16:15",
+      "scheduleStatus": "confirmed",
+      "channels": [
+        "M_LALIGA",
+        "M_PLUS"
+      ],
+      "channelStatus": "listed",
+      "verificationStatus": "verified"
+    },
+    "after": {
+      "home": "Celta",
+      "away": "Atlético de Madrid",
+      "competition": "LaLiga",
+      "season": 2026,
+      "round": "17",
+      "date": "2026-12-20",
+      "dateCandidates": [
+        "2026-12-20"
+      ],
+      "dateLabel": "Domingo 20 de diciembre",
+      "time": "16:15",
+      "scheduleStatus": "confirmed",
+      "channels": [
+        "M_LALIGA"
+      ],
+      "channelStatus": "listed",
+      "verificationStatus": "verified"
+    },
+    "evidence": {
+      "schedule": {
+        "url": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo/",
+        "text": "LaLiga · Jornada 17 · Celta – Atlético de Madrid · Domingo 20 de diciembre · 16:15",
+        "checkedAt": "2026-12-12T01:26:49+01:00"
+      },
+      "channels": {
+        "M_LALIGA": [
+          {
+            "url": "https://www.futbolenlatv.es/equipo/at-madrid",
+            "text": "2026-12-20 16:15 · Celta – Atlético de Madrid · M+ LALIGA (M54 O110), Movistar Plus+ (M8): VER PARTIDO, Orange Fútbol 1 (107), M+ LALIGA HDR (M440 O111), LaLiga TV Bar",
+            "checkedAt": "2026-12-12T01:26:49+01:00"
+          }
+        ]
+      }
+    }
   }
 ]
