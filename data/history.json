@@ -4437,5 +4437,54 @@
         ]
       }
     }
+  },
+  {
+    "at": "2026-12-15T04:33:21+01:00",
+    "matchId": "bcc843875d71786a39e3",
+    "kind": "updated",
+    "before": {
+      "home": "Atlético de Madrid",
+      "away": "Valencia",
+      "competition": "LaLiga",
+      "season": 2026,
+      "round": "16",
+      "date": "2026-12-13",
+      "dateCandidates": [
+        "2026-12-13"
+      ],
+      "dateLabel": "Domingo 13 de diciembre",
+      "time": "14:00",
+      "scheduleStatus": "confirmed",
+      "channels": [
+        "DAZN"
+      ],
+      "channelStatus": "listed",
+      "verificationStatus": "verified"
+    },
+    "after": {
+      "home": "Atlético de Madrid",
+      "away": "Valencia",
+      "competition": "LaLiga",
+      "season": 2026,
+      "round": "16",
+      "date": "2026-12-13",
+      "dateCandidates": [
+        "2026-12-13"
+      ],
+      "dateLabel": "Domingo 13 de diciembre",
+      "time": "14:00",
+      "scheduleStatus": "confirmed",
+      "channels": [],
+      "channelStatus": "pending",
+      "verificationStatus": "verified"
+    },
+    "evidence": {
+      "schedule": {
+        "url": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo/",
+        "text": "LaLiga · Jornada 16 · Atlético de Madrid – Valencia · Domingo 13 de diciembre · 14:00",
+        "checkedAt": "2026-12-15T04:33:21+01:00"
+      },
+      "channels": {}
+    }
   }
 ]
