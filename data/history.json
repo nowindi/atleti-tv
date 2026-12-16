@@ -4486,5 +4486,53 @@
       },
       "channels": {}
     }
+  },
+  {
+    "at": "2026-12-16T18:55:50+01:00",
+    "matchId": "bddbffb9d4f0b993a95c",
+    "kind": "updated",
+    "before": {
+      "home": "Atlético de Madrid",
+      "away": "Racing Santander",
+      "competition": "LaLiga",
+      "season": 2026,
+      "round": "19",
+      "date": null,
+      "dateCandidates": [
+        "2027-01-09",
+        "2027-01-10"
+      ],
+      "dateLabel": "Sábado 9 o domingo 10 de enero",
+      "time": null,
+      "scheduleStatus": "pending",
+      "channels": [],
+      "channelStatus": "pending",
+      "verificationStatus": "verified"
+    },
+    "after": {
+      "home": "Atlético de Madrid",
+      "away": "Racing Santander",
+      "competition": "LaLiga",
+      "season": 2026,
+      "round": "19",
+      "date": "2027-01-09",
+      "dateCandidates": [
+        "2027-01-09"
+      ],
+      "dateLabel": "Sábado 9 de enero",
+      "time": "14:00",
+      "scheduleStatus": "confirmed",
+      "channels": [],
+      "channelStatus": "pending",
+      "verificationStatus": "verified"
+    },
+    "evidence": {
+      "schedule": {
+        "url": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo/",
+        "text": "LaLiga · Jornada 19 · Atlético de Madrid – Racing Santander · Sábado 9 de enero · 14:00",
+        "checkedAt": "2026-12-16T18:55:50+01:00"
+      },
+      "channels": {}
+    }
   }
 ]
