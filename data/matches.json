@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T14:48:54+01:00",
+  "updatedAt": "2026-12-19T11:15:00+01:00",
   "matches": [
     {
       "id": "63f703f3711de9f169ae",
@@ -718,9 +718,29 @@
       "time": "21:00",
       "scheduleStatus": "confirmed",
       "scheduleSource": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo/",
-      "channels": [],
-      "channelEvidence": {},
-      "channelStatus": "pending",
+      "channels": [
+        "M_LALIGA"
+      ],
+      "channelEvidence": {
+        "M_LALIGA": [
+          {
+            "url": "https://www.mundoplus.tv/calendario/arosa-sc-atletico-de-madrid/",
+            "text": "16 diciembre 2026, 21:00 · Arosa SC – Atlético de Madrid · LaLiga por M+",
+            "checkedAt": "2026-12-11T11:15:00+01:00"
+          },
+          {
+            "url": "https://enquecanal.es/partido/arosa-atletico-copa-del-rey-2026-27/",
+            "text": "M+ LaLiga",
+            "checkedAt": "2026-12-11T11:15:00+01:00"
+          },
+          {
+            "url": "https://www.movistarplus.es/programacion-tv/mliga/2026-12-16",
+            "text": "Arosa – Atlético, Copa del Rey, emisión 20:50, partido 21:00",
+            "checkedAt": "2026-12-12T11:15:00+01:00"
+          }
+        ]
+      },
+      "channelStatus": "listed",
       "verificationStatus": "verified",
       "channelCheckedAt": "2026-12-18T22:07:55+01:00",
       "scheduleEvidence": {
@@ -746,7 +766,8 @@
       "scheduleStatus": "confirmed",
       "scheduleSource": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo/",
       "channels": [
-        "M_LALIGA"
+        "M_LALIGA",
+        "M_PLUS"
       ],
       "channelEvidence": {
         "M_LALIGA": [
@@ -754,12 +775,39 @@
             "url": "https://www.futbolenlatv.es/equipo/at-madrid",
             "text": "2026-12-20 16:15 · Celta – Atlético de Madrid · M+ LALIGA (M54 O110), Movistar Plus+ (M8): VER PARTIDO, Orange Fútbol 1 (107), M+ LALIGA HDR (M440 O111), M+ LALIGA 2 (M57 O112), M+ LALIGA 3 (M167 O123), LaLiga TV Bar",
             "checkedAt": "2026-12-18T22:07:55+01:00"
+          },
+          {
+            "url": "https://www.futbolenlatv.es/equipo/at-madrid",
+            "text": "2026-12-20 16:15 · Celta – Atlético de Madrid · M+ LALIGA (M54 O110), Movistar Plus+ (M8): VER PARTIDO, Orange Fútbol 1 (107), M+ LALIGA HDR (M440 O111), M+ LALIGA 3 (M167 O123), LaLiga TV Bar",
+            "checkedAt": "2026-12-16T18:55:50+01:00"
+          }
+        ],
+        "M_PLUS": [
+          {
+            "url": "https://www.movistarplus.es/deportes/programacion",
+            "text": "Plan Libre: Celta – Atlético, 20 dic, emisión 16:08; partido 16:15",
+            "checkedAt": "2026-12-11T11:15:00+01:00"
+          },
+          {
+            "url": "https://www.movistarplus.es/deportes/programacion",
+            "text": "Plan Libre 9,99€: Celta – Atlético, emisión 16:08, partido 16:15",
+            "checkedAt": "2026-12-12T11:15:00+01:00"
+          },
+          {
+            "url": "https://www.movistarplus.es/deportes/futbol-espanol/laliga-ea-sports-26-27/rc-celta-atletico-de-madrid/ficha?id=4345704&tipo=E",
+            "text": "Incluido en Plan Libre; emisión 20 diciembre 16:08; partido 16:15",
+            "checkedAt": "2026-12-17T11:15:06+01:00"
+          },
+          {
+            "url": "https://www.movistarplus.es/blog/rc-celta-atletico-madrid-jornada-17-donde-ver",
+            "text": "20 diciembre 16:15, incluido expresamente en Plan Libre",
+            "checkedAt": "2026-12-19T11:15:00+01:00"
           }
         ]
       },
       "channelStatus": "listed",
       "verificationStatus": "verified",
-      "channelCheckedAt": "2026-12-18T22:07:55+01:00",
+      "channelCheckedAt": "2026-12-19T11:15:00+01:00",
       "scheduleEvidence": {
         "url": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo/",
         "text": "LaLiga · Jornada 17 · Celta – Atlético de Madrid · Domingo 20 de diciembre · 16:15",
@@ -811,25 +859,27 @@
       "home": "Rayo Majadahonda",
       "away": "Atlético de Madrid",
       "competition": "Copa del Rey",
-      "date": "2027-01-05",
+      "date": null,
       "dateCandidates": [
-        "2027-01-05"
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07"
       ],
-      "dateLabel": "Martes 5 de enero",
+      "dateLabel": "Del 5 al 7 de enero",
       "time": null,
       "scheduleStatus": "pending",
-      "scheduleSource": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo/",
+      "scheduleSource": "https://www.atleticodemadrid.com/noticias/sorteo-rival-octavos-copa-del-rey-26-27",
       "channels": [],
       "channelEvidence": {},
       "channelStatus": "pending",
       "verificationStatus": "verified",
       "channelCheckedAt": "2026-12-18T22:07:55+01:00",
       "scheduleEvidence": {
-        "url": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo/",
-        "text": "Copa del Rey · Jornada octavos de final · Rayo Majadahonda – Atlético de Madrid · Martes 5 de enero · Sin confirmar",
-        "checkedAt": "2026-12-18T22:07:55+01:00"
+        "url": "https://www.atleticodemadrid.com/noticias/sorteo-rival-octavos-copa-del-rey-26-27",
+        "text": "Octavos de final a domicilio entre el 5 y el 7 de enero; día y hora pendientes",
+        "checkedAt": "2026-12-19T11:15:00+01:00"
       },
-      "source": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo/"
+      "source": "https://www.atleticodemadrid.com/noticias/sorteo-rival-octavos-copa-del-rey-26-27"
     },
     {
       "id": "bddbffb9d4f0b993a95c",
