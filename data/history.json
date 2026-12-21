@@ -4881,5 +4881,52 @@
       },
       "channels": {}
     }
+  },
+  {
+    "at": "2026-12-22T00:33:08+01:00",
+    "matchId": "6b1eee99ee3dbd7332dc",
+    "kind": "updated",
+    "before": {
+      "home": "Rayo Majadahonda",
+      "away": "Atlético de Madrid",
+      "competition": "Copa del Rey",
+      "season": 2026,
+      "round": "octavos de final",
+      "date": "2027-01-05",
+      "dateCandidates": [
+        "2027-01-05"
+      ],
+      "dateLabel": "Martes 5 de enero",
+      "time": null,
+      "scheduleStatus": "pending",
+      "channels": [],
+      "channelStatus": "pending",
+      "verificationStatus": "verified"
+    },
+    "after": {
+      "home": "Rayo Majadahonda",
+      "away": "Atlético de Madrid",
+      "competition": "Copa del Rey",
+      "season": 2026,
+      "round": "octavos de final",
+      "date": "2027-01-05",
+      "dateCandidates": [
+        "2027-01-05"
+      ],
+      "dateLabel": "Martes 5 de enero",
+      "time": "21:00",
+      "scheduleStatus": "confirmed",
+      "channels": [],
+      "channelStatus": "pending",
+      "verificationStatus": "verified"
+    },
+    "evidence": {
+      "schedule": {
+        "url": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo/",
+        "text": "Copa del Rey · Jornada octavos de final · Rayo Majadahonda – Atlético de Madrid · Martes 5 de enero · 21:00",
+        "checkedAt": "2026-12-22T00:33:08+01:00"
+      },
+      "channels": {}
+    }
   }
 ]
