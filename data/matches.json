@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:44:50+01:00",
+  "updatedAt": "2026-12-31T11:15:04+01:00",
   "matches": [
     {
       "id": "63f703f3711de9f169ae",
@@ -809,11 +809,21 @@
       "time": "21:00",
       "scheduleStatus": "confirmed",
       "scheduleSource": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo/",
-      "channels": [],
-      "channelEvidence": {},
-      "channelStatus": "pending",
+      "channels": [
+        "M_LALIGA"
+      ],
+      "channelEvidence": {
+        "M_LALIGA": [
+          {
+            "url": "https://www.movistarplus.es/programacion-tv/mliga/2027-01-05",
+            "text": "M+ LALIGA · Rayo Majadahonda - Atlético · retransmisión 20:50, partido 21:00",
+            "checkedAt": "2026-12-31T11:15:04+01:00"
+          }
+        ]
+      },
+      "channelStatus": "listed",
       "verificationStatus": "verified",
-      "channelCheckedAt": "2026-12-30T23:45:57+01:00",
+      "channelCheckedAt": "2026-12-31T11:15:04+01:00",
       "scheduleEvidence": {
         "url": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo/",
         "text": "Copa del Rey · Jornada octavos de final · Rayo Majadahonda – Atlético de Madrid · Martes 5 de enero · 21:00",
